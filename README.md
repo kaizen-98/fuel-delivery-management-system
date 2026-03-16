@@ -115,18 +115,12 @@ php artisan serve
 Then open:
 
 http://127.0.0.1:8000
-Screenshots
 
-You can add screenshots here after running the application.
-
-Example:
-
-Dashboard view
-Customers management
-Deliveries management
 Author
 
 Mo Alnasseri
 
 Software Developer
 Manchester, UK
+
+
