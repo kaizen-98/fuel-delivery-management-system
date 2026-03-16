@@ -54,6 +54,10 @@ Blade Templates
 
 HTML / CSS
 
+MVC Architecture
+
+Git & GitHub
+
 Database Structure
 Customers Table
 Column	Description
@@ -126,7 +130,3 @@ Mo Alnasseri
 
 Software Developer
 Manchester, UK
-
-MVC Architecture
-
-Git & GitHub
